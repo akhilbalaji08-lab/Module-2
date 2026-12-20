@@ -27,9 +27,23 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 ---
 
 ## 🧪 Program
-Add Code Here
+       
+    from math import factorial
 
+    n = int(input())
+
+    for i in range(n):
+        print(" " * (n-i), end="")
+    for j in range(i+1):
+        print(factorial(i)//(factorial(j)*factorial(i-j)), end=" ")
+    print()
+       
 ## Sample Output
 
+
+<img width="1177" height="550" alt="742764806-060cae49-0e0f-499a-a909-86a75ad6bd9a" src="https://github.com/user-attachments/assets/bcd07e09-f573-4573-bbdb-6b02cb3a2c0c" />
+
 ## Result
+Thus, the Python program to generate Pascal's Triangle using nested loops and the factorial function was successfully implemented.
+
 
