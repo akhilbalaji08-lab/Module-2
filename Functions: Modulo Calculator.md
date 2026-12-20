@@ -12,8 +12,18 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+    def result(a, b):
+        print(a % b)
+
+    a = int(input())
+    b = int(input())
+    result(a, b)
 
 ## Output
 
+<img width="1312" height="232" alt="742756032-37d2cd76-083e-4d25-b82c-a7aa2108ae97" src="https://github.com/user-attachments/assets/479aed6d-c09f-4374-a5ba-88e33fc320e2" />
+
 ## Result
+Thus, the Python program to calculate the modulo of two numbers using a user-defined function and the % operator was successfully implemented.
+
+
